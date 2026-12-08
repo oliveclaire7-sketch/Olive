@@ -1,0 +1,11 @@
+{
+  "name": "合昌經營看板",
+  "short_name": "合昌看板",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f6",
+  "theme_color": "#0f2a5c",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
